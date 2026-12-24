@@ -1,0 +1,30 @@
+PANDUAN BUILD APK DARI HP ANDROID (GITHUB ACTIONS)
+
+PENTING:
+- Ini source project + workflow cloud build, bukan APK jadi.
+- GitHub Actions akan mengompilasi APK di cloud.
+- Build belum dijalankan atau diverifikasi di perangkat fisik.
+- Fitur filter iPhone, Live Photo, flash biru pascaproses, dan stabilisasi lanjutan belum selesai pada prototipe ini.
+
+LANGKAH:
+1. Buat/login akun di https://github.com
+2. Buat repository baru bernama GS-iPhone-Camera-Pro.
+   Untuk paling mudah, pilih Public (workflow Actions tersedia tanpa konfigurasi tambahan).
+3. Ekstrak ZIP ini di HP.
+4. Di halaman repository GitHub, pilih Add file > Upload files.
+5. Unggah seluruh isi folder proyek, termasuk folder tersembunyi .github/workflows/android.yml.
+   PENTING: file workflow harus berada tepat di .github/workflows/android.yml pada root repository.
+6. Tekan Commit changes.
+7. Buka tab Actions pada repository.
+8. Pilih workflow "Build GS iPhone Camera Pro APK".
+9. Jika belum otomatis berjalan, pilih Run workflow.
+10. Tunggu sampai job selesai dengan tanda hijau.
+11. Buka hasil run, gulir ke Artifacts, unduh GS-iPhone-Camera-Pro-debug.
+12. Ekstrak artifact ZIP. Di dalamnya ada app-debug.apk.
+13. Ketuk APK dan izinkan instalasi dari sumber ini jika Android meminta.
+
+TIPS HP:
+- Jika unggah folder melalui browser HP sulit, aktifkan Situs desktop pada Chrome.
+- Pastikan folder .github tidak terlewat. Beberapa file manager menyembunyikan folder yang diawali titik.
+- Jangan unggah file ZIP sebagai satu file; GitHub perlu menerima isi proyek dan workflow pada jalur folder yang benar.
+- Jangan bagikan password atau kode OTP GitHub kepada siapa pun.

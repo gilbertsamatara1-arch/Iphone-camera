@@ -1,0 +1,31 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:background="#080808"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <androidx.camera.view.PreviewView android:id="@+id/preview"
+            android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <TextView android:id="@+id/brand" android:text="GS  •  IPHONE CAMERA PRO"
+            android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="13sp"
+            android:layout_gravity="top|center_horizontal" android:padding="18dp"
+            android:background="#55000000" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/status" android:text="PHOTO  •  1x"
+            android:textColor="#FFFFFF" android:textSize="12sp" android:layout_gravity="bottom|center_horizontal"
+            android:padding="12dp"/>
+    </FrameLayout>
+    <LinearLayout android:orientation="horizontal" android:gravity="center"
+        android:padding="10dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:id="@+id/zoomWide" android:text="0.5x*" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/zoomOne" android:text="1x" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/flash" android:text="FLASH OFF" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:gravity="center" android:padding="8dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:id="@+id/video" android:text="VIDEO" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/capture" android:text="●" android:textSize="24sp"
+            android:layout_width="88dp" android:layout_height="72dp"/>
+        <Button android:id="@+id/live" android:text="LIVE*" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <TextView android:text="*0.5x = crop/zoom jika lensa ultra-wide tidak tersedia • LIVE = fitur pengembangan"
+        android:textColor="#AAAAAA" android:textSize="10sp" android:gravity="center"
+        android:padding="8dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>
